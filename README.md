@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 | 项目 | 说明 |
 | --- | --- |
 | 适用人群 | 已有自己的 ChatGPT 账号、没有国际信用卡的国内 / 中文用户 |
-| 价格 | ChatGPT Plus **¥135 / 月**（30 天，对应官方 $20/月）；另有 Pro 100 ¥699、Pro 200 ¥1200 |
+| 价格 | ChatGPT Plus **¥139 / 月**（30 天，对应官方 $20/月）；另有 Pro 100 ¥699、Pro 200 ¥1200 |
 | 付款方式 | **微信支付**（推荐，扫码即付）、**USDT-BEP20**、**USDT-Polygon** |
 | 充值方式 | 付款后在订单页粘贴 session 账号信息，直接提交自助充值，通常几分钟到账 |
 | 账号前提 | Plus 需要账号当前为 **Free**（没有生效中的订阅）；Pro 100 支持覆盖充值 |
@@ -80,7 +80,7 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 ### 第 1 步：打开 OKSub，选择 ChatGPT Plus
 
-打开 **[oksub.net](https://oksub.net/)**，往下找到「ChatGPT 套餐」，在 **ChatGPT Plus**（¥135 / 月 · 30 天）卡片上点「**立即充值**」。
+打开 **[oksub.net](https://oksub.net/)**，往下找到「ChatGPT 套餐」，在 **ChatGPT Plus**（¥139 / 月 · 30 天）卡片上点「**立即充值**」。
 
 ![OKSub 首页的 ChatGPT 套餐：ChatGPT Plus ¥135、Pro 100 ¥699、Pro 200 ¥1200，在 Plus 卡片上点立即充值](./images/chatgpt-recharge-01-home.webp)
 
@@ -198,7 +198,7 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 | 套餐 | 价格（30 天） | 对应官方 | 适合 |
 | --- | --- | --- | --- |
-| ChatGPT Plus | ¥135 | $20/月 | 日常对话、写作、生图、轻度编程 |
+| ChatGPT Plus | ¥139 | $20/月 | 日常对话、写作、生图、轻度编程 |
 | ChatGPT Pro 100 | ¥699 | $100/月 | 重度用户，Codex 等用量更大 |
 | ChatGPT Pro 200 | ¥1200 | $200/月 | 专业用户，最高用量档 |
 

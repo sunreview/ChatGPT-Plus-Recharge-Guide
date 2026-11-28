@@ -27,7 +27,7 @@ Watch the full flow once (about 2 minutes) to get the big picture, then follow t
 | Item | Details |
 | --- | --- |
 | Who it's for | Users who already have their own ChatGPT account but no international credit card |
-| Price | ChatGPT Plus **¥135 / month** (30 days, equivalent to the official $20/month); Pro 100 ¥699 and Pro 200 ¥1200 also available |
+| Price | ChatGPT Plus **¥139 / month** (30 days, equivalent to the official $20/month); Pro 100 ¥699 and Pro 200 ¥1200 also available |
 | Payment | **WeChat Pay** (recommended, scan to pay), **USDT-BEP20**, **USDT-Polygon** |
 | How it works | After payment, paste your session account info on the order page and submit the top-up directly — usually done in a few minutes |
 | Account requirement | Plus requires the account to currently be **Free** (no active subscription); Pro 100 can be applied on top of an existing plan |
@@ -76,7 +76,7 @@ Now for the actual top-up. After watching the video above, follow the picture st
 
 ### Step 1: Open OKSub and choose ChatGPT Plus 🚪
 
-Open **[oksub.net](https://oksub.net/)**, scroll down to "ChatGPT 套餐" (ChatGPT plans) and click **"立即充值"** (Top up now) on the **ChatGPT Plus** card (¥135 / month · 30 days).
+Open **[oksub.net](https://oksub.net/)**, scroll down to "ChatGPT 套餐" (ChatGPT plans) and click **"立即充值"** (Top up now) on the **ChatGPT Plus** card (¥139 / month · 30 days).
 
 ![ChatGPT plans on the OKSub home page: ChatGPT Plus ¥135, Pro 100 ¥699, Pro 200 ¥1200 — click 立即充值 (Top up now) on the Plus card](./images/chatgpt-recharge-01-home.webp)
 
@@ -192,7 +192,7 @@ No international credit card needed: choose the ChatGPT Plus plan on [oksub.net]
 
 | Plan | Price (30 days) | Official equivalent | Best for |
 | --- | --- | --- | --- |
-| ChatGPT Plus | ¥135 | $20/month | Everyday chat, writing, image generation, light coding |
+| ChatGPT Plus | ¥139 | $20/month | Everyday chat, writing, image generation, light coding |
 | ChatGPT Pro 100 | ¥699 | $100/month | Heavy users who need more Codex and other usage |
 | ChatGPT Pro 200 | ¥1200 | $200/month | Professionals, highest usage tier |
 
