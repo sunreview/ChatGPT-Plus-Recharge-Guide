@@ -1,4 +1,4 @@
-[![OKSub：ChatGPT Plus / Pro 100 / Pro 200 代充、Claude Pro / Max 成品号，微信 / USDT 付款，可开发票，质保订阅 30 天](./images/oksub-banner.png)](https://oksub.net/)
+[![OKSub：ChatGPT Plus / Pro 100 / Pro 200 代充、Claude Pro / Max 成品号，支付宝付款，可开发票，质保订阅 30 天](./images/oksub-banner.png)](https://oksub.net/)
 
 **🌐 Language / 语言:** **简体中文** | [English](./README.en.md) | [Русский](./README.ru.md)
 
@@ -6,13 +6,13 @@
 
 **2026 年国内如何充值 / 订阅 ChatGPT Plus 会员？GPT Plus 代充、OpenAI 订阅视频图文教程（新手可用）**
 
-> 面向国内 / 中文用户的 **ChatGPT Plus 充值教程**：无需国际信用卡，在一体化充值网站 **[OKSub（oksub.net）](https://oksub.net/)** 上 **微信 / USDT 付款**，付款后在订单页**自助充值到你自己的 ChatGPT 账号**，全程不需要账号密码。本文整理了从选套餐、付款、复制账号信息到确认 Plus 状态的完整 **图文 + 视频** 流程，新手可对照操作。
+> 面向国内 / 中文用户的 **ChatGPT Plus 充值教程**：无需国际信用卡，在一体化充值网站 **[OKSub（oksub.net）](https://oksub.net/)** 上 **支付宝付款**，付款后在订单页**自助充值到你自己的 ChatGPT 账号**，全程不需要账号密码。本文整理了从选套餐、付款、复制账号信息到确认 Plus 状态的完整 **图文 + 视频** 流程，新手可对照操作。
 >
 > 📅 最后更新：2026 年 12 月
 
 ## 📌 一句话回答：国内怎么充值 ChatGPT Plus？
 
-不需要国际信用卡。打开 **[oksub.net](https://oksub.net/)** 选择 ChatGPT Plus 套餐，填写邮箱后用**微信或 USDT 付款**；付款成功会自动跳到订单页，在已登录 ChatGPT 的浏览器打开 `chatgpt.com/api/auth/session`，全选复制页面全部内容，粘贴回订单页后**直接提交充值**。通常几分钟即可完成，刷新 ChatGPT，账号就会从 **Free 升级为 Plus**。整个过程是给你自己的账号升级订阅（不是共享号、不是合租），聊天记录全部保留，订阅质保 30 天。
+不需要国际信用卡。打开 **[oksub.net](https://oksub.net/)** 选择 ChatGPT Plus 套餐，填写邮箱后用**支付宝付款**；付款成功会自动跳到订单页，在已登录 ChatGPT 的浏览器打开 `chatgpt.com/api/auth/session`，全选复制页面全部内容，粘贴回订单页后**直接提交充值**。通常几分钟即可完成，刷新 ChatGPT，账号就会从 **Free 升级为 Plus**。整个过程是给你自己的账号升级订阅（不是共享号、不是合租），聊天记录全部保留，订阅质保 30 天。
 
 ## 🎬 视频教程（约 2 分钟全流程演示，带语音讲解）
 
@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 | --- | --- |
 | 适用人群 | 已有自己的 ChatGPT 账号、没有国际信用卡的国内 / 中文用户 |
 | 价格 | ChatGPT Plus **¥139 / 月**（30 天，对应官方 $20/月）；另有 Pro 100 ¥699、Pro 200 ¥1200 |
-| 付款方式 | **微信支付**（推荐，扫码即付）、**USDT-BEP20**、**USDT-Polygon** |
+| 付款方式 | **支付宝**（电脑扫码 / 手机直接拉起支付宝 App） |
 | 充值方式 | 付款后在订单页粘贴 session 账号信息，直接提交自助充值，通常几分钟到账 |
 | 账号前提 | Plus 需要账号当前为 **Free**（没有生效中的订阅）；Pro 100 支持覆盖充值 |
 | 是否需要提供密码 | 不需要，只需在订单页粘贴 session 页面内容；**升级的是你自己的账号，聊天记录全部保留** |
@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 整个充值流程可以概括为：
 
-**选套餐 → 填邮箱 → 微信 / USDT 付款 → 复制 session 账号信息 → 粘贴后直接提交 → 刷新 ChatGPT 查看 Plus**
+**选套餐 → 填邮箱 → 支付宝付款 → 复制 session 账号信息 → 粘贴后直接提交 → 刷新 ChatGPT 查看 Plus**
 
 开始之前，建议准备好下面几样东西。
 
@@ -65,9 +65,9 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 下单时需要填写邮箱，付款成功后订单页链接会发到这个邮箱，方便随时回来继续充值或查单。
 
-### ③ 微信或 USDT
+### ③ 支付宝
 
-推荐微信扫码付款；也支持 USDT-BEP20（BSC 链）和 USDT-Polygon（手续费低）。
+用支付宝付款：电脑上扫码，手机浏览器可直接拉起支付宝 App。
 
 ---
 
@@ -90,10 +90,10 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 进入「**第一步：填写信息**」页面：
 
-![下单页：在邮箱输入框填写常用邮箱，支付方式选择微信支付、USDT-BEP20 或 USDT-Polygon](./images/chatgpt-recharge-02-checkout.webp)
+![下单页：在邮箱输入框填写常用邮箱，支付方式选择支付宝](./images/chatgpt-recharge-02-checkout.webp)
 
 - **邮箱**：填你常用的邮箱。付款成功后订单页链接会发到这里，可以随时回来继续充值或查单。
-- **支付方式**：微信支付（推荐，扫码即付）、USDT-BEP20（BSC 链）、USDT-Polygon（手续费低）三选一。
+- **支付方式**：选择支付宝。
 
 > 💡 批量采购或想用其他付款方式，可以联系客服：微信 **gracereview716** / Telegram **@aispace_kefu**。
 
@@ -115,13 +115,12 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 ![确认付款页面：ChatGPT Plus 1 个月，订单金额 ¥135.00，显示订单号、创建时间、付款方式和联系邮箱，点前往安全支付](./images/chatgpt-recharge-04-confirm.webp)
 
-页面会出现微信付款二维码，**用微信扫一扫付款**就行。用手机下单的，可以截图保存二维码，在微信「扫一扫」右上角选相册识别：
+电脑上页面会出现支付宝付款二维码，**用支付宝扫一扫付款**就行；用手机浏览器下单的，会直接拉起支付宝 App 付款：
 
-![收银台：左边是订单金额和应付总额，右边是微信付款二维码（图中为示例二维码），付款成功后页面自动跳转](./images/chatgpt-recharge-05-cashier.webp)
+![收银台：左边是订单金额和应付总额，右边是付款二维码（图中为示例二维码），付款成功后页面自动跳转](./images/chatgpt-recharge-05-cashier.webp)
 
 - ⏰ 请在 **30 分钟内**完成付款，超时订单会失效，需要重新下单。
 - 🙅 付款后**不需要截图**发给谁，页面会自动检测到账。
-- 选 USDT 的，页面会显示收款地址和**精确到小数的转账金额**，一定要用对应的网络、按页面金额一分不差地转。
 
 ### 第 5 步：付款成功，进入订单页
 
@@ -188,11 +187,11 @@ https://github.com/user-attachments/assets/2383ffa2-da6d-4785-b267-9425b47caffb
 
 ### Q1：ChatGPT 在国内怎么充值？支持哪些付款方式？
 
-支持 **微信支付** 和 **USDT（BEP20 / Polygon）** 付款，无需海外信用卡、PayPal 或虚拟卡。付款后自动进入订单页，粘贴账号信息即可自助充值，通常几分钟完成。
+支持 **支付宝** 付款，无需海外信用卡、PayPal 或虚拟卡。付款后自动进入订单页，粘贴账号信息即可自助充值，通常几分钟完成。
 
 ### Q2：ChatGPT Plus 怎么开通？
 
-国内开通 ChatGPT Plus 不需要国际信用卡：在 [oksub.net](https://oksub.net/) 选择 ChatGPT Plus 套餐，用微信或 USDT 付款，然后在订单页粘贴 session 账号信息直接提交充值，通常几分钟即可开通。详细操作见上方视频，或展开「ChatGPT Plus 充值图文步骤」。
+国内开通 ChatGPT Plus 不需要国际信用卡：在 [oksub.net](https://oksub.net/) 选择 ChatGPT Plus 套餐，用支付宝付款，然后在订单页粘贴 session 账号信息直接提交充值，通常几分钟即可开通。详细操作见上方视频，或展开「ChatGPT Plus 充值图文步骤」。
 
 ### Q3：ChatGPT Plus 多少钱一个月？Plus 和 Pro 怎么选？
 
