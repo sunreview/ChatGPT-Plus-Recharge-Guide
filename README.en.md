@@ -1,4 +1,4 @@
-[![OKSub: ChatGPT Plus / Pro 100 / Pro 200 top-up and ready-made Claude Pro / Max accounts, pay with WeChat / USDT, invoices available, 30-day subscription warranty](./images/oksub-banner.png)](https://oksub.net/)
+[![OKSub: ChatGPT Plus / Pro 100 / Pro 200 top-up and ready-made Claude Pro / Max accounts, pay with Alipay, invoices available, 30-day subscription warranty](./images/oksub-banner.png)](https://oksub.net/)
 
 **🌐 Language / 语言:** [简体中文](./README.md) | **English** | [Русский](./README.ru.md)
 
@@ -6,13 +6,13 @@
 
 **How to pay for / subscribe to ChatGPT Plus in 2026 — step-by-step video & picture guide for beginners**
 
-> A **ChatGPT Plus top-up guide** for users without an international credit card: on the all-in-one top-up site **[OKSub (oksub.net)](https://oksub.net/)** you **pay with WeChat Pay or USDT**, then **top up your own ChatGPT account yourself** on the order page — no account password required. This article walks through the full **picture + video** flow: choosing a plan, paying, copying your account info, and confirming Plus status.
+> A **ChatGPT Plus top-up guide** for users without an international credit card: on the all-in-one top-up site **[OKSub (oksub.net)](https://oksub.net/)** you **pay with Alipay**, then **top up your own ChatGPT account yourself** on the order page — no account password required. This article walks through the full **picture + video** flow: choosing a plan, paying, copying your account info, and confirming Plus status.
 >
-> 📅 Last updated: November 2026
+> 📅 Last updated: December 2026
 
 ## 📌 One-Sentence Answer: How do I pay for ChatGPT Plus without an international card?
 
-No international credit card needed. Open **[oksub.net](https://oksub.net/)**, choose the ChatGPT Plus plan, enter your email and **pay with WeChat Pay or USDT**. After payment you are taken to your order page automatically. In the browser where you are logged in to ChatGPT, open `chatgpt.com/api/auth/session`, select and copy everything on that page, paste it back into the order page and **submit the top-up directly**. Usually within a few minutes, refresh ChatGPT and your account goes from **Free to Plus**. The whole process upgrades your own account (not a shared or pooled account), your chat history is fully kept, and the subscription carries a 30-day warranty.
+No international credit card needed. Open **[oksub.net](https://oksub.net/)**, choose the ChatGPT Plus plan, enter your email and **pay with Alipay**. After payment you are taken to your order page automatically. In the browser where you are logged in to ChatGPT, open `chatgpt.com/api/auth/session`, select and copy everything on that page, paste it back into the order page and **submit the top-up directly**. Usually within a few minutes, refresh ChatGPT and your account goes from **Free to Plus**. The whole process upgrades your own account (not a shared or pooled account), your chat history is fully kept, and the subscription carries a 30-day warranty.
 
 ## 🎬 Video Tutorial (~2-minute full walkthrough with voice-over, in Chinese)
 
@@ -28,7 +28,7 @@ Watch the full flow once (about 2 minutes) to get the big picture, then follow t
 | --- | --- |
 | Who it's for | Users who already have their own ChatGPT account but no international credit card |
 | Price | ChatGPT Plus **¥139 / month** (30 days, equivalent to the official $20/month); Pro 100 ¥699 and Pro 200 ¥1200 also available |
-| Payment | **WeChat Pay** (recommended, scan to pay), **USDT-BEP20**, **USDT-Polygon** |
+| Payment | **Alipay** (scan the QR code on a computer, or open the Alipay app directly on your phone) |
 | How it works | After payment, paste your session account info on the order page and submit the top-up directly — usually done in a few minutes |
 | Account requirement | Plus requires the account to currently be **Free** (no active subscription); Pro 100 can be applied on top of an existing plan |
 | Password needed? | No — you only paste the session page content on the order page; **it's your own account being upgraded, so your chat history is fully kept** |
@@ -44,7 +44,7 @@ Watch the full flow once (about 2 minutes) to get the big picture, then follow t
 
 The whole top-up process can be summed up as:
 
-**Choose plan → Enter email → Pay with WeChat / USDT → Copy session account info → Paste and submit directly → Refresh ChatGPT to see Plus**
+**Choose plan → Enter email → Pay with Alipay → Copy session account info → Paste and submit directly → Refresh ChatGPT to see Plus**
 
 Before you start, it's best to have the following ready.
 
@@ -64,9 +64,9 @@ Open ChatGPT in your browser first and confirm:
 
 You enter an email when ordering. After payment, the order page link is sent to this email so you can come back any time to continue the top-up or check the order.
 
-### ③ WeChat Pay or USDT
+### ③ Alipay
 
-WeChat scan-to-pay is recommended; USDT-BEP20 (BSC chain) and USDT-Polygon (low fees) are also supported.
+Pay with Alipay: scan the QR code on a computer, or let your phone browser open the Alipay app directly.
 
 ---
 
@@ -86,10 +86,10 @@ You can also open the checkout page directly: [oksub.net/checkout/chatgpt-plus](
 
 You land on **"第一步：填写信息"** (Step 1: Fill in your details):
 
-![Checkout page: enter an email you use regularly, then choose WeChat Pay, USDT-BEP20 or USDT-Polygon](./images/chatgpt-recharge-02-checkout.webp)
+![Checkout page: enter an email you use regularly, then choose Alipay](./images/chatgpt-recharge-02-checkout.webp)
 
 - **Email**: use an email you check regularly. After payment, the link to your order page is sent here, so you can come back any time to continue the top-up or look up the order.
-- **Payment method**: pick one of WeChat Pay (recommended, scan to pay), USDT-BEP20 (BSC chain) or USDT-Polygon (low fees).
+- **Payment method**: choose Alipay.
 
 > 💡 For bulk purchases or other payment methods, contact support: WeChat **gracereview716** / Telegram **@aispace_kefu**.
 
@@ -111,13 +111,12 @@ On the **"确认付款"** (Confirm payment) page, check the plan, amount and con
 
 ![Confirm payment page: ChatGPT Plus, 1 month, order amount ¥135.00, with order number, creation time, payment method and contact email — click 前往安全支付 (Go to secure payment)](./images/chatgpt-recharge-04-confirm.webp)
 
-A WeChat payment QR code appears — just **scan it with WeChat to pay**. If you are ordering on your phone, take a screenshot of the QR code and, in WeChat's "Scan", tap the album icon at the top right to read it:
+On a computer an Alipay QR code appears — just **scan it with Alipay to pay**. If you are ordering in a phone browser, the Alipay app opens directly for payment:
 
-![Checkout: order amount and total on the left, WeChat payment QR code on the right (sample code in the picture); the page moves on automatically after payment](./images/chatgpt-recharge-05-cashier.webp)
+![Checkout: order amount and total on the left, payment QR code on the right (sample code in the picture); the page moves on automatically after payment](./images/chatgpt-recharge-05-cashier.webp)
 
 - ⏰ Please pay **within 30 minutes**; expired orders become invalid and you'll need to order again.
 - 🙅 You **don't need to send a screenshot** to anyone after paying — the page detects the payment automatically.
-- If you chose USDT, the page shows the receiving address and **the exact amount to the decimal place**. Use the matching network and send exactly the amount shown.
 
 ### Step 5: Payment successful — go to the order page 🎉
 
@@ -182,11 +181,11 @@ If it still shows Free after refreshing, try in order: wait a few dozen seconds 
 
 ### Q1: How do I pay for ChatGPT without an international card? Which payment methods are supported?
 
-**WeChat Pay** and **USDT (BEP20 / Polygon)** are supported — no overseas credit card, PayPal or virtual card needed. After payment you go straight to the order page, paste your account info and top up yourself, usually within a few minutes.
+**Alipay** is supported — no overseas credit card, PayPal or virtual card needed. After payment you go straight to the order page, paste your account info and top up yourself, usually within a few minutes.
 
 ### Q2: How do I activate ChatGPT Plus?
 
-No international credit card needed: choose the ChatGPT Plus plan on [oksub.net](https://oksub.net/), pay with WeChat Pay or USDT, then paste your session account info on the order page and submit the top-up directly — Plus is usually active within a few minutes. See "ChatGPT Plus Top-Up Picture Steps" above for details.
+No international credit card needed: choose the ChatGPT Plus plan on [oksub.net](https://oksub.net/), pay with Alipay, then paste your session account info on the order page and submit the top-up directly — Plus is usually active within a few minutes. See "ChatGPT Plus Top-Up Picture Steps" above for details.
 
 ### Q3: How much is ChatGPT Plus per month? Plus or Pro?
 
