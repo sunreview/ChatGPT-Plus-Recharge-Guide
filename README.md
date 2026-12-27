@@ -2,13 +2,13 @@
 
 **🌐 Language / 语言:** **简体中文** | [English](./README.en.md) | [Русский](./README.ru.md)
 
-# 🚀 ChatGPT 代充 / ChatGPT 充值 / ChatGPT 订阅保姆级教程（2026 最新）｜ChatGPT Plus / Pro / Codex 代充，几分钟到账，附 Claude 代充
+# 🚀 ChatGPT 充值 / ChatGPT 代充 / ChatGPT 订阅保姆级教程（2026 年 12 月最新）｜ChatGPT Plus / Pro / Codex 代充，几分钟到账，附 Claude 代充
 
 **2026 年国内如何充值 / 订阅 ChatGPT Plus 会员？GPT Plus 代充、OpenAI 订阅视频图文教程（新手可用）**
 
 > 面向国内 / 中文用户的 **ChatGPT Plus 充值教程**：无需国际信用卡，在一体化充值网站 **[OKSub（oksub.net）](https://oksub.net/)** 上 **微信 / USDT 付款**，付款后在订单页**自助充值到你自己的 ChatGPT 账号**，全程不需要账号密码。本文整理了从选套餐、付款、复制账号信息到确认 Plus 状态的完整 **图文 + 视频** 流程，新手可对照操作。
 >
-> 📅 最后更新：2026 年 11 月
+> 📅 最后更新：2026 年 12 月
 
 ## 📌 一句话回答：国内怎么充值 ChatGPT Plus？
 
